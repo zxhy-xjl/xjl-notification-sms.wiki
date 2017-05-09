@@ -1,0 +1,2 @@
+Welcome to the xjl-notification-sms wiki!
+这个是短信接口定义，包含两个方法sendSMS发送短信和sendVerifyCode发送验证码，具体的实现需要在单独的包中做，如smsAliyun就是这个接口的一个具体实现
